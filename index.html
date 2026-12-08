@@ -9,48 +9,111 @@
     <!-- Header -->
     <header>
       <strong>FocusOrb</strong>
-      <nav>
+      <nav aria-label="Main">
         <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
-        <a href="#signin">Sign in</a>
+        <a href="#waitlist">Join the beta</a>
       </nav>
     </header>
 
     <!-- Heao -->
-    <section>
-      <h1>Turn scattered pings into deep, uninterrupted team progress.</h1>
+    <section aria-labelledby="hero-title">
+      <h1 id="hero-title">Turn scattered pings into deep, uninterrupted team progress.</h1>
       <p><span>FocusOrb</span> replaces endless notifications and messy to-do lists with synchronized, structured work sprints. Built specifically for small teams, it keeps everyone aligned on top priorities without constant status meetings. Protect your team's calendar and ship meaningful work faster.</p>
-      <a href="#signin">Start for free</a>
+      <a href="##waitlist">Start for free</a>
     </section>
 
     <!-- Features -->
-    <section id="features">
-      <ul>
-        <li>
-          <p><strong>Focus session timer</strong></p>
-          <p>Run synchronized deep-work blocks that automatically mute distractions and signal quiet hours across your entire team.</p>
-        </li>
-        <li>
-          <p><strong>shared team dashboard</strong></p>
-          <p>See what every teammate is actively working on in real time without sending a single "got a minute?" message.</p>
-        </li>
-        <li>
-          <p><strong>Weekly progress report</strong></p>
-          <p>Review automated summaries of completed focus hours and shipped tasks to spot bottlenecks and celebrate wins every Friday.</p>
-        </li>
-      </ul>
+    <section id="features" aria-labelledby="features-title">
+      <h2 id="features-title">What FocusOrb does</h2>
+      <article>
+        <h3>Focus session timer</h3>
+        <p>Block distractions and commit to one task at a time.</p>
+      </article>
+      <article>
+        <h3>Shared team dashboard</h3>
+        <p>See everyone's focus score in one place, no meeting needed.</p>
+      </article>
+      <article>
+        <h3>Weekly progress report</h3>
+        <p>Auto-generated every Friday, ready to share with stakeholders.</p>
+      </article>
     </section>
 
-    <!-- CTA -->
-    <section id="signin">
-      <h2>Join the beta</h2>
+    <!-- Testimaonials -->
+    <section id="testimonials" aria-labelledby="testimonials-title">
+      <h2 id="testimonials-title">What early users say</h2>
+      <figure>
+        <blockquote>"Our weekly standups shrank from 45 minutes to 10 once everyone had a shared focus log."</blockquote>
+        <figcaption>Zara, climate marketplace founder</figcaption>
+      </figure>
+      <figure>
+        <blockquote>"Investors stopped asking for status decks mid-sprint. The weekly report handled it."</blockquote>
+        <figcaption>Noah, AI ops lead</figcaption>
+      </figure>
+      <figure>
+        <blockquote>"Three months in, meeting debt is down 40%. That is the only metric the board cares about."</blockquote>
+        <figcaption>Mei, Head of Ops</figcaption>
+      </figure>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" aria-labelledby="pricing-title">
+      <h2 id="pricing-title">Simple pricing</h2>
+      <dl>
+        <dt>Explorer</dt>
+        <dd>Free forever. Up to 3 team members. Focus session timer.</dd>
+        <dt>Collective</dt>
+        <dd>$12 per seat per month. Unlimited members. Shared dashboard and weekly reports.</dd>
+      </dl>
+    </section>
+
+    <!-- Waitlist -->
+    <section id="waitlist" aria-labelledby="waitlist-title">
+      <h2 id="waitlist-title">Join the beta</h2>
       <p>We are onboarding a small group of teams ahead of our public launch to help shape the future of calm, focused work. Sign up below to reserve your spot, get priority onboarding, and lock in early-adopter perks.</p>
-      <a href="#">Join the waitlist</a>
+      <form action="">
+        <fieldset>
+          <legend>Your details</legend>
+          <p>
+            <label for="fullName">Full name<span>*</span></label>
+            <input type="text" id="fullName" name="fullName" autocomplete="name" required />
+          </p>
+          <p>
+            <label for="workEmail">Work email<span>*</span></label>
+            <input type="email" name="workEmail" id="workEmail" required />
+          </p>
+          <p>
+            <label for="role">Your role<span>*</span></label>
+            <select name="role" id="role" required>
+              <option value="">Select a role</option>
+              <option value="founder">Founder</option>
+              <option value="operator">Operator</option>
+              <option value="engineer">Engineer</option>
+              <option value="designer">Designer</option>
+            </select>
+          </p>
+          <p>
+            <label for="team">Tell us about your team</label>
+            <textarea name="team" id="team"></textarea>
+          </p>
+          <p id="beta-hints">Beta participants commit to weekly check-ins and honest feedback during the three-month pilot.</p>
+          <p>
+            <input type="checkbox" id="acknowledgment" name="acknowledgment" aria-describedby="beta-hints" required />
+            <label for="acknowledgment">I understand the beta obligations<span>*</span>.</label>
+          </p>
+        </fieldset>
+        <button type="submit">Reserve beta seat</button>
+      </form>
     </section>
 
     <!-- Footer -->
     <footer>
-      <p>FocusOrb - ©2026</p>
+      <nav aria-label="Footer">
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+      </nav>
+      <p><small>FocusOrb - ©2026</small></p>
     </footer>
   </body>
 </html>
